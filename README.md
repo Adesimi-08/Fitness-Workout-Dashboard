@@ -4,15 +4,16 @@ Project Overview
 
 An interactive Power BI data analytics project exploring fitness activities, workout patterns, and user health indicators. The dashboard analyses activity levels, workout duration, calories burned, sleep patterns, heart rate, and other fitness metrics to uncover trends in user behaviour and physical activity.
  
-Dashboard Preview
+## Dashboard Preview
 
-"Fitness Dashboard - Overview" (./Workout_dashboard_1.png)
+![Fitness Dashboard - Overview](./Screenshot/Workout_dashboard_1.png)
 
-"Fitness Dashboard - User Activity" (./Workout_dashboard_2.png)
+![Fitness Dashboard - User Activity](./Screenshot/Workout_dashboard_2.png)
 
-"Fitness Dashboard - Workout Analysis" (./Workout_dashboard_3.png)
+![Fitness Dashboard - Workout Analysis](./Screenshot/Workout_dashboard_3.png)
 
-"Fitness Dashboard - Fitness Metrics" (./Workout_dashboard_4.png)
+![Fitness Dashboard - Fitness Metrics](./Screenshot/Workout_dashboard_4.png)
+
 Project Objective
 
 The objective is to transform fitness and workout data into meaningful insights that help users understand activity patterns, monitor fitness indicators, and explore relationships between different health and workout metrics.

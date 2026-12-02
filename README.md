@@ -6,7 +6,7 @@ An interactive Power BI data analytics project exploring fitness activities, wor
  
 ## Dashboard Preview
 
-![Fitness Dashboard - Overview](./Screenshot/Workout_dashboard_1.png)
+![Fitness Dashboard](Workout_dashboard_1.png)
 
 ![Fitness Dashboard - User Activity](./Screenshot/Workout_dashboard_2.png)
 
